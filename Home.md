@@ -52,6 +52,10 @@ Hi, wellcome to my e-commerce admin panel. This is a [Next.js](https://nextjs.or
 
 ---
 
+Seguime en: [LinkedIn - maria-eugenia-costa](https://www.linkedin.com/in/maria-eugenia-costa/)
+
+---
+
 ## Getting Started
 
 First, run the development server:
